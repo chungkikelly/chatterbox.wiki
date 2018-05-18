@@ -7,4 +7,3 @@ Welcome to the Chatterbox wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
